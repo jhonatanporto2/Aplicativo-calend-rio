@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Folga de Jhonatan</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#5a0d12">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3f6;--card:#fff;--ink:#132a3a;--mut:#566b7a;--work:#1f4e79;--workInk:#fff;--off:#ffd166;--offInk:#3a2a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1b24;--card:#182936;--ink:#eaf2f7;--mut:#9fb3c2;--work:#3b78ad}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Bricolage Grotesque',system-ui,sans-serif}
+body::after{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;background:#5a0d12 url(1000608069.jpg) center/cover}
+main{max-width:460px;margin:12px auto;width:calc(100% - 20px);padding:20px 14px;border-radius:20px;background:color-mix(in srgb,var(--bg) 82%,transparent)}
+h1{margin:0 0 12px;font-size:2rem}
+h2{font-size:1.2rem;margin:0;text-align:center}
+button{font:inherit;font-weight:700;background:var(--card);color:var(--ink);border:0;border-radius:12px;min-width:46px;min-height:46px;cursor:pointer}
+button:disabled{opacity:.35}
+button:focus-visible{outline:3px solid var(--work);outline-offset:2px}
+.w{background:var(--work);color:var(--workInk)}
+.f{background:var(--off);color:var(--offInk)}
+#hoje{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border-radius:18px;padding:18px;font-size:1.5rem;margin-bottom:18px}
+#hoje small{display:block;font-size:.95rem;font-weight:400}
+#hoje img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}
+nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.g{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:10px;text-align:center}
+.g b{font-size:.8rem;color:var(--mut)}
+button.d{aspect-ratio:3/4;min-width:0;min-height:0;padding:0;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+button.d.w{background:var(--work);color:var(--workInk)}
+button.d.f{background:var(--off);color:var(--offInk)}
+.d small{font-size:.62rem;font-weight:400}
+.t{outline:3px solid var(--ink);outline-offset:1px}
+#res{color:var(--mut);text-align:center}
+#ir{display:block;margin:auto;padding:0 18px}
+dialog{border:0;border-radius:20px;padding:0;width:min(92vw,400px);background:var(--card);color:var(--ink);max-height:90vh}
+dialog::backdrop{background:#000a}
+dialog img{width:100%;height:300px;object-fit:cover;display:block}
+.c{padding:16px}
+.c h3{margin:0 0 4px}
+.c p{line-height:1.45}
+.tag{display:inline-block;border-radius:8px;padding:3px 10px;font-weight:700}
+.c button{width:100%;background:var(--bg)}
+</style>
+</head>
+<body>
+<main>
+<h1>Folga de Jhonatan</h1>
+<button id="hoje"></button>
+<nav><button id="ant" aria-label="Mês anterior">‹</button><h2 id="mes"></h2><button id="prox" aria-label="Próximo mês">›</button></nav>
+<div class="g" id="cal"></div>
+<p id="res"></p>
+<button id="ir">Voltar para hoje</button>
+</main>
+<dialog id="dlg"><img id="foto" alt=""><div class="c"><h3 id="dt"></h3><span class="tag" id="tp"></span><p><em id="leg"></em></p><p><strong id="fr"></strong></p><p id="co"></p><button id="fechar">Fechar</button></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
